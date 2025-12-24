@@ -1,0 +1,20 @@
+# zwave nodeId for scene controllers that this script should attend to
+scene_controller_node_ids: [2, 3, 4, 5]
+
+# map of button values to state
+button_state_map:
+  '001': 'on'
+  '002': 'off'
+  '003': 'stage'
+  '004': 'stage+pots'
+
+# map of state to Companion buttons to press (page/row/col)
+state_companion_map:
+  on: '14/1/0'
+  off: '14/2/0'
+  stage: '14/3/0'
+  'stage+pots': '14/4/0'
+
+# urls
+zwave_websocket_url: "ws://localhost:3000"
+companion_url: "http://localhost:8000"

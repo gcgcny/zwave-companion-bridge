@@ -1,0 +1,16 @@
+[Unit]
+Description=Z-Wave Companion Bridge
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/srv/zwave-companion-bridge
+ExecStart=/usr/bin/node /srv/zwave-companion-bridge/dist/index.js
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
